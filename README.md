@@ -14,9 +14,9 @@
 
   Machine Learning, AI, DevOps and advanced Python
 
-- 💬 Ask me about  Photoshop, WordPress, HTML, CSS and Python**
+- 💬 Ask me about  Photoshop, WordPress, HTML, CSS and Python
 
-- 📫 How to reach me  ilya.rmz3322@gmail.com**
+- 📫 How to reach me  ilya.rmz3322@gmail.com
 
 - ⚡ Fun fact  It all started with HTML, then I fell in love with
 
