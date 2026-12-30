@@ -1,3 +1,4 @@
+![logl](https://github.com/Ilya-Rmz/Ilya-Rmz/blob/main/banner.png?raw=true)
 <h1 align="center">Hi 👋, I'm ilya</h1>
 <h3 align="center">Hi, I'm Ilia Ramezani 👋 A passionate computer engineer who loves front-end development, Python and Photoshop. I design clean, user-friendly websites with HTML, CSS, JavaScript and WordPress, and build handy tools with Python.</h3>
 
